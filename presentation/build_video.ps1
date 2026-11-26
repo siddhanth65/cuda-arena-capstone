@@ -48,7 +48,7 @@ function SceneSeg($n, $title, $videoInput) {
 $t1 = TF 'c_title.txt' 'CUDA Arena'
 $t2 = TF 'c_sub.txt' 'Massively Parallel GPU Tic-Tac-Toe Tournament'
 $t3 = TF 'c_who.txt' "Siddhanth Susheel`nCoursera capstone project  ·  github.com/siddhanth65/cuda-arena"
-$t4 = TF 'c_disc.txt' "All footage is real screen capture from the author's laptop (NVIDIA GeForce RTX 3050 Laptop GPU).`nAll results are real measurements.  Narration is a synthetic text-to-speech voice (Microsoft David, Windows SAPI).`nThe narration script was prepared with AI assistance and reviewed by the presenter."
+$t4 = TF 'c_disc.txt' "All footage is real screen capture from the author's laptop (NVIDIA GeForce RTX 3050 Laptop GPU).`nAll results are real measurements.  Narration is a synthetic text-to-speech voice (Microsoft David, Windows SAPI).`nNarration script written by Siddhanth Susheel."
 Card 'seg_00_intro.mp4' 7 @("drawbox=x=0:y=0:w=iw:h=10:color=${ACC}@1:t=fill", (DT $t1 $FB 110 'white' '(w-text_w)/2' 300), (DT $t2 $FR 48 $ACC '(w-text_w)/2' 450), (DT $t3 $FR 34 '0xc9d1d9' '(w-text_w)/2' 590), (DT $t4 $FR 24 '0x8b949e' '(w-text_w)/2' 820))
 foreach ($sc in $scenes) {
   $a = TF "s_num$($sc.Scene).txt" ("{0} / 8" -f $sc.Scene); $c = TF "s_t$($sc.Scene).txt" $sc.Title
