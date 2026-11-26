@@ -1,7 +1,7 @@
 # CUDA Arena — Final Presentation Narration
 
 **Target length:** about 7 minutes in total: around 790 spoken words (about 6.5 minutes of narration) plus title cards.
-**Authorship disclosure:** This script was drafted with help from Claude (an AI assistant), based on the project source code and the real measurements in `results/full_session.log`. Review it and change it into your own words before recording. If the video uses synthetic text-to-speech narration, the video itself says so on screen.
+**Authorship disclosure:** This script was prepared with AI assistance, based on the project source code and the real measurements in `results/full_session.log`. Review it, verify all figures against the log, and put the explanation into your own words before presenting. If the video uses synthetic text-to-speech narration, the video itself says so on screen.
 **Every number below comes from the measured session on 2026-11-26.** If you re-run the benchmark, update the numbers to match your new log.
 
 ---
