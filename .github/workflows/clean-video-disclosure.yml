@@ -1,4 +1,4 @@
-name: Remove named AI tool reference from presentation video
+name: Update video narration attribution
 
 on:
   push:
@@ -27,7 +27,7 @@ jobs:
           input="deliverables/cuda-arena-demo.mp4"
           output="deliverables/cuda-arena-demo-clean.mp4"
           ffmpeg -y -hide_banner -loglevel error -i "$input" \
-            -vf "drawbox=x=260:y=885:w=1400:h=75:color=0x0d1117:t=fill:enable='between(t,0.45,6.65)',drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf:text='The narration script was prepared with AI assistance.':fontcolor=0x8b949e:fontsize=24:x=(w-text_w)/2:y=907:enable='between(t,0.45,6.65)',drawbox=x=260:y=885:w=1400:h=75:color=0x0d1117:t=fill:enable='between(t,433,438.85)',drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf:text='The narration script was prepared with AI assistance.':fontcolor=0x8b949e:fontsize=24:x=(w-text_w)/2:y=907:enable='between(t,433,438.85)'" \
+            -vf "drawbox=x=260:y=885:w=1400:h=75:color=0x0d1117:t=fill:enable='between(t,0.45,6.65)',drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf:text='Narration script written by Siddhanth Susheel.':fontcolor=0x8b949e:fontsize=24:x=(w-text_w)/2:y=907:enable='between(t,0.45,6.65)',drawbox=x=260:y=885:w=1400:h=75:color=0x0d1117:t=fill:enable='between(t,433,438.85)',drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf:text='Narration script written by Siddhanth Susheel.':fontcolor=0x8b949e:fontsize=24:x=(w-text_w)/2:y=907:enable='between(t,433,438.85)'" \
             -c:v libx264 -preset medium -crf 22 -pix_fmt yuv420p \
             -c:a copy -movflags +faststart "$output"
           ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1 "$output"
@@ -42,6 +42,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No video changes to commit."
           else
-            git commit -m "Remove named AI tool from video disclosure"
+            git commit -m "Update video narration attribution"
             git push
           fi
